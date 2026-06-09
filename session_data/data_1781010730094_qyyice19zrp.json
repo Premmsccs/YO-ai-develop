@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "Top 10 customers by revenue"
+  },
+  {
+    "role": "assistant",
+    "content": "• WHAT: This query identifies the top 10 customer demographics contributing the most to total revenue.\n• WHY: Understanding which customer segments are most profitable can help in targeting marketing efforts and product development.\n• IMPACT: Focusing on high-revenue customer demographics can lead to increased overall profitability and more efficient resource allocation.\n• HOW TO IMPROVE: Analyze the specific needs and preferences of these top demographics to tailor products, services, and supply chain strategies more effectively."
+  }
+]
