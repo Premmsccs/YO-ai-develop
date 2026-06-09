@@ -6,3 +6,9 @@ httpx
 sqlparse
 yfinance
 pandas
+
+
+
+
+
+
