@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+pymssql
+httpx
+sqlparse
+yfinance
+pandas
